@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joshue Alexander | Software Engineer Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #09090b;
+            --card-bg: #141416;
+            --text-main: #fafafa;
+            --text-muted: #a1a1aa;
+            --accent: #2563eb;
+            --border: #27272a;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            padding: 0 1.5rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 4rem 0;
+        }
+
+        /* Navbar / Marca */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6rem;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.25rem;
+            letter-spacing: -0.05em;
+        }
+
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.95rem;
+            margin-left: 1.5rem;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-main);
+        }
+
+        /* Hero Section */
+        header {
+            margin-bottom: 6rem;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            letter-spacing: -0.06em;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            max-width: 650px;
+            margin-bottom: 2.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--text-main);
+            color: var(--bg-color);
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: background-color 0.2s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #e4e4e7;
+            transform: translateY(-2px);
+        }
+
+        /* Secciones */
+        section {
+            margin-bottom: 6rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: -0.04em;
+            margin-bottom: 2rem;
+        }
+
+        /* Cuadrícula de Proyectos */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            padding: 2rem;
+            border-radius: 8px;
+            transition: border-color 0.2s, transform 0.2s;
+        }
+
+        .card:hover {
+            border-color: #3f3f46;
+            transform: translateY(-4px);
+        }
+
+        .card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.75rem;
+            letter-spacing: -0.02em;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.5;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .tags span {
+            display: inline-block;
+            background: var(--bg-color);
+            border: 1px solid var(--border);
+            color: var(--text-muted);
+            padding: 0.25rem 0.6rem;
+            font-size: 0.8rem;
+            border-radius: 4px;
+        }
+
+        /* Habilidades */
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .skill-badge {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            color: var(--text-main);
+        }
+
+        /* Footer / Contacto */
+        footer {
+            border-top: 1px solid var(--border);
+            padding-top: 3rem;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin-bottom: 1rem;
+        }
+
+        footer a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid var(--border);
+            transition: border-color 0.2s;
+        }
+
+        footer a:hover {
+            border-color: var(--text-main);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <nav>
+            <div class="logo">JAZQ.dev</div>
+            <div class="nav-links">
+                <a href="#proyectos">Proyectos</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+        </nav>
+
+        <header>
+            <h1>Joshue Alexander<br>Zambrano Quintana</h1>
+            <p class="subtitle">Estudiante de Ingeniería en Software enfocado en transformar lógica compleja en código limpio. Me apasiona el diseño de arquitectura backend, la optimización de bases de datos y la creación de soluciones digitales eficientes y escalables.</p>
+            <a href="mailto:jzambranoq7@unemi.edu.ec" class="btn">Hablemos de software</a>
+        </header>
+
+        <section id="proyectos">
+            <h2>Proyectos de Ingeniería</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>TruePath</h3>
+                    <p>Diseño y desarrollo de una plataforma web orientada al sector turístico. Implementada bajo arquitectura MVC para optimizar la gestión de rutas dinámicas y mejorar la experiencia de navegación del usuario.</p>
+                    <div class="tags">
+                        <span>Django</span>
+                        <span>Python</span>
+                        <span>Arquitectura Web</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Sistema de Gestión de Inventario</h3>
+                    <p>Aplicación de control comercial estructurada mediante un modelo de ciclo de vida incremental. Diseñada para garantizar la consistencia de datos en almacén y automatizar reportes de stock en tiempo real.</p>
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>SQL</span>
+                        <span>Modular Design</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades">
+            <h2>Habilidades Técnicas</h2>
+            <div class="skills-grid">
+                <div class="skill-badge">Desarrollo Backend</div>
+                <div class="skill-badge">Python & Django</div>
+                <div class="skill-badge">Diseño de Bases de Datos</div>
+                <div class="skill-badge">Ciclos de Vida del Software (IEEE)</div>
+                <div class="skill-badge">Git & Control de Versiones</div>
+                <div class="skill-badge">Modelado UML</div>
+            </div>
+        </section>
+
+        <footer id="contacto">
+            <p>© 2026 Joshue Alexander Zambrano Quintana. Todos los derechos reservados.</p>
+            <p>UNEMI - Ingeniería en Software | Contáctame en: <a href="mailto:jzambranoq7@unemi.edu.ec">jzambranoq7@unemi.edu.ec</a></p>
+        </footer>
+    </div>
+
+</body>
+</html>
